@@ -1,0 +1,1 @@
+Completed making JSON liblaries (Collaboration Pack is not yet.), and classes which can calculate Chart Potential
