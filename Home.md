@@ -1,12 +1,26 @@
-# Welcome to the ArcaeaCalculationTools wiki!
 # ArcaeaCakculationTools wiki へようこそ！
 
-# 開発進捗　-Development Processes
+主に進捗や追加した機能などを書いていきます<br>
+
+## 実装済機能
+
+* 譜面別ポテンシャル計算
+* 譜面定数の取得（判明のみ）
+* 日本語曲名の取得
+* スコアグレードの取得
+
+## 実装予定機能
+
+* Steps値計算
+* パートナー経験値計算
+* パフォーマンスレート計算
+* 譜面定数計算（取得ではない）
+* 総合ポテンシャル計算（到達可能含む）
+
+## 開発進捗　-Development Processes
 
 ### 2020/05/31
 開発開始
-Started to develop
 
 ### 2020/06/01
 サイドストーリーパックまでのJSONライブラリ、譜面別ポテンシャルの計算用クラスの2つが作成完了
-Completed making JSON liblaries (Collaboration Pack is not yet.), and classes which can calculate Chart Potential.
